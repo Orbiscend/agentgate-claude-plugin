@@ -9,7 +9,7 @@ Human-in-the-loop Jira integration for [Claude Code](https://docs.anthropic.com/
 
 ## Prerequisites
 
-1. **AgentGate Forge app** installed on your Atlassian instance — available on the [Atlassian Marketplace](https://marketplace.atlassian.com/)
+1. **AgentGate Forge app** installed on your Atlassian instance — available on the [Atlassian Marketplace](https://marketplace.atlassian.com/apps/588250174/agentgate-supervised-access-for-ai-agents-to-jira?hosting=cloud&tab=overview)
 2. **jd-cli** installed:
    ```bash
    npm install -g @orbiscend/agentgate-for-jira
@@ -42,5 +42,5 @@ Claude can read Jira freely but cannot write directly — it always proposes cha
 
 ## Learn more
 
-- [AgentGate on Atlassian Marketplace](https://marketplace.atlassian.com/)
-- [jd-cli on npm](https://www.npmjs.com/package/@orbiscend/agentgate-for-jira)
+- [AgentGate on Atlassian Marketplace](https://marketplace.atlassian.com/apps/588250174/agentgate-supervised-access-for-ai-agents-to-jira?hosting=cloud&tab=overview)
+- [jd-cli on npm](https://www.npmjs.com/package/@orbiscend/jd-cli)
