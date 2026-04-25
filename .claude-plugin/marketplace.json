@@ -1,0 +1,10 @@
+{
+  "schema_version": "1.0",
+  "plugins": [
+    {
+      "name": "agentgate-for-jira",
+      "description": "Human-in-the-loop Jira integration for Claude Code. Requires the AgentGate Forge app.",
+      "path": "."
+    }
+  ]
+}

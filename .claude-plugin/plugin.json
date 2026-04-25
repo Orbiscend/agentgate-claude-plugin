@@ -1,0 +1,29 @@
+{
+  "name": "agentgate-for-jira",
+  "description": "Human-in-the-loop Jira integration for Claude Code",
+  "version": "1.0.0",
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "jd prime"
+          }
+        ]
+      }
+    ],
+    "PreCompact": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "jd prime"
+          }
+        ]
+      }
+    ]
+  }
+}
